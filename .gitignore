@@ -3,3 +3,5 @@ build/
 __pycache__/
 *.o
 hello
+sensor_check
+*.log
